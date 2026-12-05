@@ -1,0 +1,1 @@
+güvenlik görevlileri yerine ai
